@@ -1,0 +1,4 @@
+backend/notes.db
+__pycache__/
+venv/
+.venv/
